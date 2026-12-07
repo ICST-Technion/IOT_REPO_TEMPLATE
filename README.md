@@ -1,6 +1,7 @@
-## XXXXX Project by :  
+## Home NAS + KVM Project by : Group 14  
   
 ## Details about the project
+A home NAS that is off by default. An ESP32 wakes it on demand from a Flutter app (Wake-on-LAN, also from outside the home), checks that it is really ready, and shuts it down gracefully when idle. The ESP32 also gives remote control of the NAS computer (camera on the screen + USB keyboard/mouse, KVM), serves recently used files from a microSD cache while the NAS is asleep, and the NAS shares its files with the family as a network drive (Samba).
  
 ## Folder description :
 * ESP32: source code for the esp side (firmware).

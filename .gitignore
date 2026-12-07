@@ -1,1 +1,3 @@
 ESP32/SECRETS.h
+# local secrets (any folder)
+SECRETS.h
